@@ -113,7 +113,18 @@ without justification.
 2.  Build an Excel dashboard using the same dataset.
 3.  Build an interactive Power BI dashboard with sales, product,
     customer, and country insights.
-4.  Add dashboard screenshots and documented findings after those
+
+    ## Project Dashboards
+
+### Excel Dashboard
+[View / Download Excel Dashboard]((https://docs.google.com/spreadsheets/d/1_XmHLt26UwPjChl8b-Gdid9YfGn2mfS0/edit?usp=sharing&ouid=107568875044700146892&rtpof=true&sd=true))
+
+### Power BI Dashboard
+[View / Download Power BI Dashboard](https://drive.google.com/file/d/1KnS_FZS9cuT_oaDTuWpysXuMmXsF4szT/view?usp=sharing)
+
+### SQL Analysis
+The SQL master file is available in this repository.
+5.  Add dashboard screenshots and documented findings after those
     deliverables are complete.
 
 ## Data Source
