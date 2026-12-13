@@ -113,7 +113,15 @@ without justification.
 2. Document key business insights and findings.
 3. Showcase the completed project on LinkedIn.
 
-    ## Project Dashboards
+  ## Project Dashboards
+
+### Excel Dashboard Preview
+
+![Excel Dashboard](Excel_Dashboard.png)
+
+### Power BI Dashboard Preview
+
+![Power BI Dashboard](PowerBI_Dashboard.png)
 
 ### Excel Dashboard
 [View / Download Excel Dashboard](https://docs.google.com/spreadsheets/d/1_XmHLt26UwPjChl8b-Gdid9YfGn2mfS0/edit?usp=sharing&ouid=107568875044700146892&rtpof=true&sd=true)
