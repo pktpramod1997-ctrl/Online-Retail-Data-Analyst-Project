@@ -136,3 +136,16 @@ The SQL master file is available in this repository. It includes data cleaning, 
 ## Data Source
 
 UCI Machine Learning Repository, **Online Retail** dataset.
+
+## Key Findings
+
+- Analyzed 541,909 raw transaction records.
+- Removed 5,268 duplicate records, resulting in 536,641 clean records.
+- Identified 135,037 records with missing Customer IDs.
+- Identified 401,604 records with valid Customer IDs.
+- Total revenue analyzed: approximately £9.73 million.
+- Total orders analyzed: 22,064.
+- Total unique customers: 4,372.
+- Analyzed monthly revenue and order trends.
+- Identified top-performing countries, products, and customers.
+- Created interactive Excel and Power BI dashboards with filters for detailed analysis.
