@@ -104,15 +104,14 @@ without justification.
 -   **SQL analysis:** Core analysis completed.
 -   **GitHub documentation:** README prepared; repository upload remains
     to be done.
--   **Excel dashboard:** Planned.
--   **Power BI dashboard:** Planned.
+-    **Excel dashboard:** Completed.
+-    **Power BI dashboard:** Completed.
 
 ## Next Steps
 
-1.  Upload the SQL script and this README to a GitHub repository.
-2.  Build an Excel dashboard using the same dataset.
-3.  Build an interactive Power BI dashboard with sales, product,
-    customer, and country insights.
+1. Upload dashboard screenshots to the GitHub repository.
+2. Document key business insights and findings.
+3. Showcase the completed project on LinkedIn.
 
     ## Project Dashboards
 
@@ -122,10 +121,9 @@ without justification.
 ### Power BI Dashboard
 [View / Download Power BI Dashboard](https://drive.google.com/file/d/1KnS_FZS9cuT_oaDTuWpysXuMmXsF4szT/view?usp=sharing)
 
-### SQL Analysis
-The SQL master file is available in this repository.
-5.  Add dashboard screenshots and documented findings after those
-    deliverables are complete.
+## SQL Analysis
+
+The SQL master file is available in this repository. It includes data cleaning, data quality checks, and business analysis queries.
 
 ## Data Source
 
